@@ -2,7 +2,7 @@
 
 usage: python run_eval.py BASE_URL [runs]
   agent      : POST BASE_URL/api/run (JSON mode), each case `runs` times (text gets a trailing marker to bypass cache)
-  filter     : 복지로-style filter (life stage + household checkboxes) — what a family member would read
+  filter     : 복지로-style filter (life stage + household checkboxes), i.e. what a family member would read
   llm_only   : ask the same model family with no data: "list the welfare services this person can get"
 Writes eval/results/*.json and eval/RESULTS.md.
 """

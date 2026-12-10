@@ -2,7 +2,7 @@
 import json, os, sys, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = os.path.join(HERE, os.environ.get("RESULTS", "results")); os.makedirs(R, exist_ok=True)
-TOKEN = next(l.split("=", 1)[1].strip() for l in open(os.path.join(HERE, "..", "app", ".dev.vars")) if l.startswith("EVAL_TOKEN="))
+TOKEN = os.environ.get("EVAL_TOKEN", "")
 base = sys.argv[1].rstrip("/"); runs = int(sys.argv[2])
 for c in json.load(open(os.path.join(HERE, os.environ.get("CASES", "cases.json")), encoding="utf-8")):
     for k in range(runs):
@@ -11,7 +11,7 @@ for c in json.load(open(os.path.join(HERE, os.environ.get("CASES", "cases.json")
             continue
         text = c["text"] + (" " * k)
         req = urllib.request.Request(base + "/api/run", data=json.dumps({"text": text}).encode(),
-                                     headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0 eval", "X-Fresh": "1", "X-Eval-Token": TOKEN})
+                                     headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0 eval", "X-Fresh": "1", **({"X-Eval-Token": TOKEN} if TOKEN else {})})
         t = time.time()
         try:
             res = json.loads(urllib.request.urlopen(req, timeout=480).read())

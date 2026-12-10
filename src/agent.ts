@@ -516,7 +516,7 @@ export async function run(ctx: Ctx, text: string, emit: Emit): Promise<RunResult
     r.status === "fulfilled"
       ? r.value
       : {
-          // Could not read these in time: show them honestly as "확인 필요" instead of dropping them.
+          // not read in time: keep as "확인 필요" rather than dropping
           verdicts: groups[i].map((s) => ({
             id: s.id, verdict: "확인 필요" as const, why: "지금은 원문 대조를 마치지 못했습니다. 다시 찾기를 누르면 확인합니다.",
             quote: "", quoteOk: false, ask: null, askKey: null, general: false,

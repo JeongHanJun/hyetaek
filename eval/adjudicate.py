@@ -1,5 +1,5 @@
 """Answer key = draft labels (Gemma 4 31B, every service x case) + hand review of every disagreement
-with the agent (disagree.txt). Classes: Y (eligible on stated facts), M (one or two unknown facts),
+with the agent. Classes: Y (eligible on stated facts), M (one or two unknown facts),
 N (not eligible), U (open to everyone / not tailored: hotlines, legal counselling, general campaigns),
 R (already receiving). Tailored metrics use Y only; U and R are reported separately."""
 import json

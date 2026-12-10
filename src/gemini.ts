@@ -38,8 +38,7 @@ export async function askJson<T>(
   opts: { thinking?: number; timeoutMs?: number } = {},
 ): Promise<LlmResult<T>> {
   let lastErr: unknown = null;
-  // Each model gets one short retry on a rate-limit (per-minute caps clear quickly), then the next model.
-  // Per-minute limits clear quickly, so each model gets up to three tries (waits 0s, 6s, 12s); daily limits skip it.
+  // per-minute limits: up to 3 tries per model (0s, 6s, 12s). daily limit: next model
   const tries = models.flatMap((m) => [m, m, m]);
   for (let ti = 0; ti < tries.length; ti++) {
     const model = tries[ti];
