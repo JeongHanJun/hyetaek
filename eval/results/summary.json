@@ -1,0 +1,356 @@
+[
+ {
+  "case": "c1",
+  "text": "어머니 78세, 혼자 사세요. 기초연금 받으시고 무릎이 안 좋아서 내년 봄에 인공관절 수술하실 예정이에요.",
+  "agent": [
+   {
+    "gold_Y": 6,
+    "gold_M": 81,
+    "shown": 26,
+    "found_Y": 6,
+    "recall_Y": 1.0,
+    "recall_Y_as_yes": 0.667,
+    "yes_n": 6,
+    "yes_wrong": 0,
+    "shown_precision": 0.885,
+    "shown_N": 2,
+    "seconds": 142.0,
+    "yes": 6,
+    "check": 20,
+    "questions": 2,
+    "quote_ok": 6,
+    "read_chars": 20318,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 6,
+   "gold_M": 81,
+   "shown": 143,
+   "found_Y": 5,
+   "recall_Y": 0.833,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.413,
+   "shown_N": 74,
+   "read_chars": 84795,
+   "read_minutes": 170
+  },
+  "llm_only": {
+   "gold_Y": 6,
+   "gold_M": 81,
+   "shown": 9,
+   "found_Y": 1,
+   "recall_Y": 0.167,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.667,
+   "shown_N": 1,
+   "named": 13,
+   "not_in_bokjiro": 4
+  }
+ },
+ {
+  "case": "c2",
+  "text": "아버지 82세, 작년에 치매 진단 받으셨고 어머니(79세)가 혼자 돌보세요. 두 분 다 기초연금 받으세요.",
+  "agent": [
+   {
+    "gold_Y": 7,
+    "gold_M": 105,
+    "shown": 20,
+    "found_Y": 7,
+    "recall_Y": 1.0,
+    "recall_Y_as_yes": 0.571,
+    "yes_n": 4,
+    "yes_wrong": 0,
+    "shown_precision": 1.0,
+    "shown_N": 0,
+    "seconds": 9.2,
+    "yes": 4,
+    "check": 16,
+    "questions": 2,
+    "quote_ok": 4,
+    "read_chars": 14085,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 7,
+   "gold_M": 105,
+   "shown": 143,
+   "found_Y": 6,
+   "recall_Y": 0.857,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.517,
+   "shown_N": 66,
+   "read_chars": 84795,
+   "read_minutes": 170
+  },
+  "llm_only": {
+   "gold_Y": 7,
+   "gold_M": 105,
+   "shown": 5,
+   "found_Y": 1,
+   "recall_Y": 0.143,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.6,
+   "shown_N": 1,
+   "named": 10,
+   "not_in_bokjiro": 5
+  }
+ },
+ {
+  "case": "c3",
+  "text": "저희 어머니 69세, 이혼한 동생 대신 초등학생 손녀 둘을 키우세요. 국민기초생활수급자(생계급여)세요.",
+  "agent": [
+   {
+    "gold_Y": 32,
+    "gold_M": 97,
+    "shown": 64,
+    "found_Y": 27,
+    "recall_Y": 0.844,
+    "recall_Y_as_yes": 0.594,
+    "yes_n": 30,
+    "yes_wrong": 1,
+    "shown_precision": 0.938,
+    "shown_N": 3,
+    "seconds": 30.7,
+    "yes": 30,
+    "check": 34,
+    "questions": 2,
+    "quote_ok": 30,
+    "read_chars": 50452,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 32,
+   "gold_M": 97,
+   "shown": 80,
+   "found_Y": 22,
+   "recall_Y": 0.688,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.762,
+   "shown_N": 19,
+   "read_chars": 63734,
+   "read_minutes": 127
+  },
+  "llm_only": {
+   "gold_Y": 32,
+   "gold_M": 97,
+   "shown": 11,
+   "found_Y": 8,
+   "recall_Y": 0.25,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 1.0,
+   "shown_N": 0,
+   "named": 17,
+   "not_in_bokjiro": 6
+  }
+ },
+ {
+  "case": "c4",
+  "text": "아버지 63세, 올해 회사에서 퇴직하셨고 일자리를 찾고 계세요. 어머니랑 두 분이 전세 사세요.",
+  "agent": [
+   {
+    "gold_Y": 2,
+    "gold_M": 81,
+    "shown": 23,
+    "found_Y": 2,
+    "recall_Y": 1.0,
+    "recall_Y_as_yes": 0.5,
+    "yes_n": 4,
+    "yes_wrong": 0,
+    "shown_precision": 0.913,
+    "shown_N": 2,
+    "seconds": 7.9,
+    "yes": 4,
+    "check": 19,
+    "questions": 2,
+    "quote_ok": 4,
+    "read_chars": 12456,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 2,
+   "gold_M": 81,
+   "shown": 140,
+   "found_Y": 0,
+   "recall_Y": 0.0,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.443,
+   "shown_N": 78,
+   "read_chars": 79210,
+   "read_minutes": 158
+  },
+  "llm_only": {
+   "gold_Y": 2,
+   "gold_M": 81,
+   "shown": 6,
+   "found_Y": 0,
+   "recall_Y": 0.0,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.333,
+   "shown_N": 2,
+   "named": 9,
+   "not_in_bokjiro": 3
+  }
+ },
+ {
+  "case": "c5",
+  "text": "어머니 74세, 시각장애(심한 장애)가 있으시고 혼자 사세요. 의료급여 받으세요.",
+  "agent": [
+   {
+    "gold_Y": 27,
+    "gold_M": 100,
+    "shown": 69,
+    "found_Y": 25,
+    "recall_Y": 0.926,
+    "recall_Y_as_yes": 0.593,
+    "yes_n": 26,
+    "yes_wrong": 0,
+    "shown_precision": 0.957,
+    "shown_N": 2,
+    "seconds": 16.7,
+    "yes": 26,
+    "check": 43,
+    "questions": 2,
+    "quote_ok": 26,
+    "read_chars": 47761,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 27,
+   "gold_M": 100,
+   "shown": 65,
+   "found_Y": 12,
+   "recall_Y": 0.444,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.723,
+   "shown_N": 17,
+   "read_chars": 46906,
+   "read_minutes": 94
+  },
+  "llm_only": {
+   "gold_Y": 27,
+   "gold_M": 100,
+   "shown": 15,
+   "found_Y": 4,
+   "recall_Y": 0.148,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.733,
+   "shown_N": 1,
+   "named": 22,
+   "not_in_bokjiro": 7
+  }
+ },
+ {
+  "case": "c6",
+  "text": "아버지 71세, 6·25 참전유공자세요. 어머니랑 시골에서 두 분이 사시고 농사는 작년에 그만두셨어요.",
+  "agent": [
+   {
+    "gold_Y": 7,
+    "gold_M": 101,
+    "shown": 52,
+    "found_Y": 7,
+    "recall_Y": 1.0,
+    "recall_Y_as_yes": 1.0,
+    "yes_n": 11,
+    "yes_wrong": 0,
+    "shown_precision": 0.904,
+    "shown_N": 5,
+    "seconds": 86.2,
+    "yes": 11,
+    "check": 41,
+    "questions": 2,
+    "quote_ok": 11,
+    "read_chars": 37650,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.6-flash",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite",
+     "gemini-3.5-flash-lite"
+    ]
+   }
+  ],
+  "filter": {
+   "gold_Y": 7,
+   "gold_M": 101,
+   "shown": 20,
+   "found_Y": 2,
+   "recall_Y": 0.286,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.75,
+   "shown_N": 5,
+   "read_chars": 14934,
+   "read_minutes": 30
+  },
+  "llm_only": {
+   "gold_Y": 7,
+   "gold_M": 101,
+   "shown": 10,
+   "found_Y": 1,
+   "recall_Y": 0.143,
+   "recall_Y_as_yes": 0.0,
+   "yes_n": 0,
+   "yes_wrong": 0,
+   "shown_precision": 0.8,
+   "shown_N": 2,
+   "named": 12,
+   "not_in_bokjiro": 2
+  }
+ }
+]

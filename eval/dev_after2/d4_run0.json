@@ -1,0 +1,1435 @@
+{
+ "profile": {
+  "who": "어머니",
+  "age": 70,
+  "sex": "여",
+  "summary": "70세 여성, 아버지와 동거 중이며 작년 유방암 수술 이력 있음, 수급 혜택 없음",
+  "facts": {
+   "암": true
+  },
+  "conditions": [
+   "유방암 수술"
+  ],
+  "receiving": [],
+  "notes": [
+   "작년에 유방암 수술하셨음",
+   "아버지(72세)와 같이 사심",
+   "따로 받는 수급은 없으심"
+  ]
+ },
+ "funnel": {
+  "total": 461,
+  "afterRules": 138,
+  "screened": 69,
+  "yes": 2,
+  "check": 43
+ },
+ "receiving": [],
+ "verdicts": [
+  {
+   "id": "WLF00006303",
+   "verdict": "해당 없음",
+   "why": "기초연금수급자나 치매환자 등 조건에 맞지 않습니다.",
+   "quote": "치매환자, 경도인지장애진단자 등 재산관리 위험이 있거나 위험이 예상되는 자로 기초연금수급권자를 대상으로 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003238",
+   "verdict": "확인 필요",
+   "why": "의료급여수급권자 여부를 확인해야 합니다.",
+   "quote": "의료급여수급권자 중 20~64세 세대주 및 세대원을 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "의료급여 수급을 받고 있나요?",
+   "askKey": "의료급여 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00000102",
+   "verdict": "확인 필요",
+   "why": "국민기초생활보장법 또는 의료급여법에 따른 수급권자인지 확인이 필요합니다.",
+   "quote": "「국민기초생활보장법」에 의한 수급권자",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 의료급여 수급자인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00004639",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 또는 차상위계층에 해당하는지 확인이 필요합니다.",
+   "quote": "(기초생활수급자) 「국민기초생활보장법」에서 정한 생계급여, 의료급여, 주거급여, 교육급여 수급자",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00001176",
+   "verdict": "확인 필요",
+   "why": "소득이나 의료급여 수급 여부를 확인해야 합니다.",
+   "quote": "건강보험가입자 및 피부양자로서 당해연도 검진대상자 중 보험료 부과기준",
+   "quoteOk": true,
+   "ask": "의료급여수급자 또는 건강보험료 기준을 충족하나요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00001138",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 또는 차상위 계층 여부를 확인해야 합니다.",
+   "quote": "「국민기초생활보장법」에 따른 수급자 및 차상위 계층을 지원합니다.",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00001177",
+   "verdict": "확인 필요",
+   "why": "의료급여 수급자나 건강보험 본인부담액 경감 대상인지 확인이 필요합니다.",
+   "quote": "노인장기요양보험 장기요양급여 이용자 중 아래에 해당하는 경우 본인부담금을 감경합니다.",
+   "quoteOk": true,
+   "ask": "장기요양급여를 이용하고 있나요?",
+   "askKey": "장기요양 이용",
+   "general": false
+  },
+  {
+   "id": "WLF00000099",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 또는 차상위계층 여부를 확인해야 합니다.",
+   "quote": "신규 장애인 등록이 필요한 기초생활수급자",
+   "quoteOk": true,
+   "ask": "기초생활수급자 또는 차상위계층인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00000072",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 여부를 확인해야 합니다.",
+   "quote": "「국민기초생활보장법」에 따른 생계, 의료, 주거, 교육 급여 중 하나 이상의 급여를 받는 자",
+   "quoteOk": true,
+   "ask": "기초생활수급자인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00000103",
+   "verdict": "확인 필요",
+   "why": "노인장기요양보험 급여대상자 판정을 받았는지 확인이 필요합니다.",
+   "quote": "노인장기요양보험 급여대상자(1~5등급, 인지지원등급)를 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "장기요양등급을 받았나요?",
+   "askKey": "장기요양등급",
+   "general": false
+  },
+  {
+   "id": "WLF00006196",
+   "verdict": "해당 없음",
+   "why": "자활근로사업 참여 이력이 없으므로 대상이 아닙니다.",
+   "quote": "(지급대상) 자활근로사업에 참여하던 생계급여 수급자가 민간시간 취·창업으로 생계급여 탈수급한 경우 지급합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006291",
+   "verdict": "확인 필요",
+   "why": "요실금 진단 여부와 소득 기준 충족 여부를 확인해야 합니다.",
+   "quote": "진단기준 : 의료기관에서 요실금으로 진단",
+   "quoteOk": true,
+   "ask": "요실금 진단을 받고 의료비를 지출했나요?",
+   "askKey": "질병 진단",
+   "general": false
+  },
+  {
+   "id": "WLF00006278",
+   "verdict": "해당 없음",
+   "why": "한부모가족에 해당하지 않아 대상이 아닙니다.",
+   "quote": "한부모가족의 18세 미만 아동과 그 부양자 중 아래에 해당하는 자를 대상으로 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001164",
+   "verdict": "확인 필요",
+   "why": "만 70세이나 소득인정액이 기준 이하인지 확인이 필요합니다.",
+   "quote": "만 65세 이상인 어르신으로서 소득인정액이 매년 보건복지부장관이 정하여 고시하는 금액 이하인 사람",
+   "quoteOk": true,
+   "ask": "기초연금을 받고 있나요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00003191",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자, 차상위계층, 기초연금수급자 중 하나에 해당하는지 확인이 필요합니다.",
+   "quote": "국민기초생활 수급자, 차상위 계층 또는 기초연금수급자",
+   "quoteOk": false,
+   "ask": "기초연금을 받고 있나요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00001159",
+   "verdict": "해당 없음",
+   "why": "결핵환자 입원·격리치료명령 대상이 아니므로 해당하지 않습니다.",
+   "quote": "입원(격리치료)명령을 받아 소득을 상실한 결핵환자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004638",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 또는 차상위계층 여부를 확인해야 합니다.",
+   "quote": "기초생활수급자 (생계급여, 주거급여, 의료급여, 교육급여)",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00001169",
+   "verdict": "확인 필요",
+   "why": "의료급여 수급권자 여부를 확인해야 합니다.",
+   "quote": "65세 이상 의료급여 수급권자를 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "의료급여 수급을 받고 있나요?",
+   "askKey": "의료급여 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00001069",
+   "verdict": "해당 없음",
+   "why": "산재노동자 및 관련 장해급여 결정 이력이 없어 대상이 아닙니다.",
+   "quote": "의학적으로 합병증 등 예방관리를 위한 진료가 필요한 44개 증상이 있는 산재노동자를 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000074",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 또는 차상위계층 여부를 확인해야 합니다.",
+   "quote": "기초생활수급자 및 차상위계층을 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00003241",
+   "verdict": "확인 필요",
+   "why": "국민연금 수급자 여부를 확인해야 합니다.",
+   "quote": "만 60세 이상의 국민연금 수급자를 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "국민연금을 받고 있나요?",
+   "askKey": "국민연금 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00000100",
+   "verdict": "확인 필요",
+   "why": "수급자 자격 및 근로소득 기준을 확인해야 합니다.",
+   "quote": "총 근로(사업)소득이 기준 중위소득 40%의 60% 이상인 생계·의료급여 수급 가구",
+   "quoteOk": true,
+   "ask": "기초생활수급자이며 근로소득이 있나요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00000888",
+   "verdict": "확인 필요",
+   "why": "무주택 세대 구성원인지 소득·자산 요건 확인이 필요합니다.",
+   "quote": "생계급여·의료급여 수급자, 국가유공자... 등 무주택세대 구성원을 대상으로 합니다.",
+   "quoteOk": false,
+   "ask": "무주택 세대인가요?",
+   "askKey": "주택 소유",
+   "general": false
+  },
+  {
+   "id": "WLF00006227",
+   "verdict": "확인 필요",
+   "why": "기초생활수급자 여부를 확인해야 합니다.",
+   "quote": "기초생활수급자, 장애인, 국가유공자, 단체 및 시설을 지원합니다.",
+   "quoteOk": true,
+   "ask": "기초생활수급자인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00004637",
+   "verdict": "확인 필요",
+   "why": "생계급여 또는 의료급여 수급자 여부를 확인해야 합니다.",
+   "quote": "기초생활수급자(생계급여, 의료급여수급자)",
+   "quoteOk": true,
+   "ask": "생계급여 또는 의료급여 수급자인가요?",
+   "askKey": "수급자 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00001184",
+   "verdict": "확인 필요",
+   "why": "작년 유방암 수술을 받으셨으나 국가암검진 수검 여부와 소득 기준 확인이 필요합니다.",
+   "quote": "건강보험가입자(50% 이하)인 사람이 2021년 6월 30일까지 국가암검진을 수검",
+   "quoteOk": true,
+   "ask": "2021년 6월 30일 이전에 국가암검진을 받으셨나요?",
+   "askKey": "암검진 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00000055",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자나 차상위계층 등 수급 자격에 해당하지 않습니다.",
+   "quote": "기초생활수급자 및 차상위계층을 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000049",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자 가구나 차상위계층 등 지원 대상에 해당하지 않습니다.",
+   "quote": "생계·의료·주거·교육 급여 수급권자의 가구 및 차상위계층",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001128",
+   "verdict": "확인 필요",
+   "why": "수급 혜택은 없으시며, 지자체 추천을 통한 복지사각지대 대상인지 확인이 필요합니다.",
+   "quote": "기초생활수급가구, 차상위계층, 복지사각지대(기초지자체 추천)",
+   "quoteOk": true,
+   "ask": "지자체로부터 복지사각지대 대상자로 추천받으셨나요?",
+   "askKey": "지자체 추천",
+   "general": false
+  },
+  {
+   "id": "WLF00003171",
+   "verdict": "해당 없음",
+   "why": "의료급여 1종 수급권자에 해당하지 않습니다.",
+   "quote": "1종 수급권자 중 외래 본인부담금 면제자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003190",
+   "verdict": "해당 없음",
+   "why": "의료급여 수급자에 해당하지 않습니다.",
+   "quote": "대지급금을 신청한 수급자 중 대불조건에 해당되는 수급자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003273",
+   "verdict": "해당 없음",
+   "why": "의료급여 수급권자에 해당하지 않습니다.",
+   "quote": "의료급여 수급권자 중에서 급여대상 본인부담금이",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003257",
+   "verdict": "확인 필요",
+   "why": "만 70세이시며 현재 기초연금을 받고 계신지 확인이 필요합니다.",
+   "quote": "기초연금법 제2조 제3호에 따른 기초연금 수급자",
+   "quoteOk": false,
+   "ask": "현재 기초연금을 받고 계신가요?",
+   "askKey": "기초연금 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00006226",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자, 차상위계층, 장애인 등 대상 자격에 해당하지 않습니다.",
+   "quote": "기초생활수급자, 차상위계층, 장애인, 국가유공자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003267",
+   "verdict": "해당 없음",
+   "why": "생계·의료·주거급여 수급자나 의사자에 해당하지 않습니다.",
+   "quote": "생계, 의료, 주거급여 수급자가 사망한 경우",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000087",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자나 국가유공자 등 지방세 감면 대상에 해당하지 않습니다.",
+   "quote": "국민기초생활 보장법에 따른 수급자",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000946",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자, 차상위계층 등 산림복지소외자에 해당하지 않습니다.",
+   "quote": "기초생활수급자, 차상위계층, 한부모가족",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003202",
+   "verdict": "해당 없음",
+   "why": "의료급여 수급권자에 해당하지 않습니다.",
+   "quote": "의료급여수급자 중 급여대상 본인부담금이",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003218",
+   "verdict": "해당 없음",
+   "why": "의료급여 1종 수급권자에 해당하지 않습니다.",
+   "quote": "1종 수급권자 전체의 외래 본인부담금을 지원합니다",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006224",
+   "verdict": "해당",
+   "why": "만 70세로 65세 이상 연령 요건을 충족합니다.",
+   "quote": "65세 이상인 자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000923",
+   "verdict": "해당 없음",
+   "why": "의료급여 수급자에 해당하지 않습니다.",
+   "quote": "의료급여 수급자 중에서 보건복지부 장관이 고시하는",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006333",
+   "verdict": "확인 필요",
+   "why": "유방암 수술 이력이 있으시며 산정특례 등록 여부 확인이 필요합니다.",
+   "quote": "암 등 질환으로 확진받아 등록기준을 충족하여 의사가 발행한 산정특례 등록 신청서를",
+   "quoteOk": false,
+   "ask": "유방암으로 산정특례 등록 신청을 하셨나요?",
+   "askKey": "산정특례 등록",
+   "general": false
+  },
+  {
+   "id": "WLF00003213",
+   "verdict": "해당",
+   "why": "만 70세로 65세 이상 어르신 예방접종 대상에 해당합니다.",
+   "quote": "65세이상 어르신(1960.12.31.이전 출생자)",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001155",
+   "verdict": "확인 필요",
+   "why": "만 70세이시며 기초연금 수급 여부에 따라 지원 사업 유형이 달라집니다.",
+   "quote": "사회활동 지원사업 참여 조건에 부합하는 65세 이상 어르신을 지원",
+   "quoteOk": true,
+   "ask": "현재 기초연금을 받고 계신가요?",
+   "askKey": "기초연금 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00003264",
+   "verdict": "해당",
+   "why": "전국 주민 누구나 이용할 수 있는 일반 건강증진 사업입니다.",
+   "quote": "전국 시/도 및 시/군/구의 일반 주민을 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": true
+  },
+  {
+   "id": "WLF00006229",
+   "verdict": "확인 필요",
+   "why": "만 70세로 75세 미만이나 공무원 등 제외 대상 해당 여부 확인이 필요합니다.",
+   "quote": "75세 미만 모든 국민을 대상으로 지원합니다.",
+   "quoteOk": true,
+   "ask": "현재 공무원이나 사립학교 교직원에 재직 중이신가요?",
+   "askKey": "제외 대상",
+   "general": false
+  },
+  {
+   "id": "WLF00001100",
+   "verdict": "해당",
+   "why": "만 70세 고령자로서 공공도서관 지원 대상에 해당합니다.",
+   "quote": "고령자와 저시력자 등 공공도서관 이용자를 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": true
+  },
+  {
+   "id": "WLF00006238",
+   "verdict": "해당 없음",
+   "why": "근로자가 아닌 계속고용제도를 운영하는 사업주를 위한 지원입니다.",
+   "quote": "정년에 도달한 근로자를 정년 이후에도 계속 고용하는 제도를 운영하는 사업주",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004648",
+   "verdict": "확인 필요",
+   "why": "만 70세이시며 산업재해 장해등급 판정 이력이 있으신지 확인이 필요합니다.",
+   "quote": "산업재해보상보험법상의 장해등급이 제1~3급에 해당하는 자",
+   "quoteOk": false,
+   "ask": "산업재해 장해등급 판정을 받으신 적이 있나요?",
+   "askKey": "산재 장해등급",
+   "general": false
+  },
+  {
+   "id": "WLF00000047",
+   "verdict": "확인 필요",
+   "why": "만 70세이시며 고혈압 또는 당뇨병 진단을 받으셨는지 확인이 필요합니다.",
+   "quote": "사업지역(19개 시군구)에 거주하는 30세 이상 고혈압·당뇨병 환자",
+   "quoteOk": true,
+   "ask": "고혈압이나 당뇨병 진단을 받으셨나요?",
+   "askKey": "고혈압 당뇨 진단",
+   "general": false
+  },
+  {
+   "id": "WLF00004660",
+   "verdict": "해당 없음",
+   "why": "60세 이상 근로자의 수가 증가하는 사업주를 지원하는 제도입니다.",
+   "quote": "60세 이상인 근로자의 수가 증가하는 사업주",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000050",
+   "verdict": "해당 없음",
+   "why": "무공훈장을 받은 무공수훈자 본인을 대상으로 합니다.",
+   "quote": "60세 이상 무공수훈자 본인을",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001108",
+   "verdict": "확인 필요",
+   "why": "만 55세 이상이지만 주택 소유 및 공시가격 여부를 확인해야 합니다.",
+   "quote": "합산가격 공시가격 12억원 이하 주택 소유자",
+   "quoteOk": true,
+   "ask": "보유한 주택의 공시가격이 12억원 이하인가요?",
+   "askKey": "주택 공시가격",
+   "general": false
+  },
+  {
+   "id": "WLF00000069",
+   "verdict": "확인 필요",
+   "why": "60세 이상 여성이지만 부양의무자가 없는지 확인이 필요합니다.",
+   "quote": "부양의무자가 없는 65세 이상 남성 또는 60세 이상 여성",
+   "quoteOk": true,
+   "ask": "부양의무자가 없으신가요?",
+   "askKey": "부양의무자 유무",
+   "general": false
+  },
+  {
+   "id": "WLF00003280",
+   "verdict": "확인 필요",
+   "why": "55세 이상이나 도서벽지 거주 여부와 배뇨장애 의심 여부를 확인해야 합니다.",
+   "quote": "도서벽지 등에 거주하는 55세 이상 전립선, 요실금 등 배뇨장애 의심자",
+   "quoteOk": true,
+   "ask": "도서벽지 지역에 거주하시나요?",
+   "askKey": "거주 지역",
+   "general": false
+  },
+  {
+   "id": "WLF00003240",
+   "verdict": "확인 필요",
+   "why": "65세 이상 노인에 해당하나 소득수준이나 디지털 교육 수요 등 세부 선정기준 확인이 필요합니다.",
+   "quote": "노인(65세이상) 등",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층에 해당하시나요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00001179",
+   "verdict": "확인 필요",
+   "why": "만 60세 이상이지만 무릎인공관절 수술이 필요하고 저소득층인지 확인이 필요합니다.",
+   "quote": "무릎인공관절 수술이 필요한 만 60세 이상 저소득층 노인",
+   "quoteOk": true,
+   "ask": "기초생활수급자나 차상위계층에 해당하시나요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00006265",
+   "verdict": "확인 필요",
+   "why": "70세로 만 65세 이상 조건은 맞으나 소득이나 독거 여부 등 다른 조건을 확인해야 합니다.",
+   "quote": "주민등록등본상 만65세 이상인 자",
+   "quoteOk": true,
+   "ask": "혼자 살고 계시나요?",
+   "askKey": "독거 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00005004",
+   "verdict": "확인 필요",
+   "why": "만 60세 이상이지만 소득기준과 치매진단검사 필요 여부를 확인해야 합니다.",
+   "quote": "(소득기준) 기준 중위소득 120% 이하",
+   "quoteOk": true,
+   "ask": "가구 소득이 기준 중위소득 120% 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00003194",
+   "verdict": "확인 필요",
+   "why": "65세 이상이나 장기요양등급을 받았는지 확인이 필요합니다.",
+   "quote": "장기요양 1~5등급을 받은 사람",
+   "quoteOk": true,
+   "ask": "장기요양등급을 받으셨나요?",
+   "askKey": "장기요양등급",
+   "general": false
+  },
+  {
+   "id": "WLF00003248",
+   "verdict": "확인 필요",
+   "why": "65세 이상이지만 장기요양등급 판정 여부를 확인해야 합니다.",
+   "quote": "장기요양 1~5등급 또는 인지지원등급을 받은 사람",
+   "quoteOk": true,
+   "ask": "장기요양등급을 받으셨나요?",
+   "askKey": "장기요양등급",
+   "general": false
+  },
+  {
+   "id": "WLF00001111",
+   "verdict": "확인 필요",
+   "why": "만 60세 이상이지만 취약지역 거주 여부를 확인해야 합니다.",
+   "quote": "취약지역 거주 만60세 이상 국민",
+   "quoteOk": true,
+   "ask": "소멸위험지역이나 문화환경 취약지역에 거주하시나요?",
+   "askKey": "거주 지역",
+   "general": false
+  },
+  {
+   "id": "WLF00001093",
+   "verdict": "확인 필요",
+   "why": "아버지와 동거 중인 노인 2인 가구에 해당하므로 소득 및 질환 여부를 확인해야 합니다.",
+   "quote": "기초생활수급자, 차상위 또는 기초연금수급자인 가구 중",
+   "quoteOk": true,
+   "ask": "기초연금을 받고 계시나요?",
+   "askKey": "기초연금 수급",
+   "general": false
+  },
+  {
+   "id": "WLF00003244",
+   "verdict": "확인 필요",
+   "why": "65세 이상이지만 무주택세대구성원인지와 소득·자산 기준을 확인해야 합니다.",
+   "quote": "무주택세대구성원으로 소득 및 자산보유기준을 충족",
+   "quoteOk": true,
+   "ask": "현재 무주택자이신가요?",
+   "askKey": "주택 소유 여부",
+   "general": false
+  },
+  {
+   "id": "WLF00001119",
+   "verdict": "확인 필요",
+   "why": "작년 유방암 수술 이력이 있으나 소득인정액 기준 충족 여부를 확인해야 합니다.",
+   "quote": "기준 중위소득의 50% 이하인 자",
+   "quoteOk": true,
+   "ask": "가구 소득이 기준 중위소득 50% 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00006295",
+   "verdict": "해당",
+   "why": "모든 주민이 혜택을 받을 수 있는 일반 서비스입니다.",
+   "quote": "모든 주민들이 마을변호사 제도의 혜택을 받을 수 있습니다",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": true
+  },
+  {
+   "id": "WLF00006308",
+   "verdict": "해당",
+   "why": "법률 상담이 필요한 국민이라면 누구나 이용할 수 있는 일반 서비스입니다.",
+   "quote": "법률 상담이 필요한 국민을 대상으로",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": true
+  },
+  {
+   "id": "WLF00003179",
+   "verdict": "확인 필요",
+   "why": "수술이나 입원이 필요한 중한 질병 또는 위기사유 발생 여부를 확인해야 합니다.",
+   "quote": "중한 질병 또는 부상을 당해 발생한 의료비를 감당하기 곤란한 사람",
+   "quoteOk": true,
+   "ask": "현재 의료비를 감당하기 어려운 위기상황이신가요?",
+   "askKey": "위기 사유",
+   "general": false
+  },
+  {
+   "id": "WLF00003247",
+   "verdict": "확인 필요",
+   "why": "국민에 해당하나 소득, 재산, 의료비 부담 수준 기준을 확인해야 합니다.",
+   "quote": "선정기준(질환, 소득, 재산, 의료비 부담 수준)을 모두 충족하는 자",
+   "quoteOk": true,
+   "ask": "가구 소득이 기준 중위소득 100% 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  }
+ ],
+ "questions": [
+  {
+   "key": "수급자 여부",
+   "ask": "기초생활수급자나 의료급여 수급자인가요?",
+   "ids": [
+    "WLF00000102",
+    "WLF00004639",
+    "WLF00001138",
+    "WLF00000099",
+    "WLF00000072",
+    "WLF00004638",
+    "WLF00000074",
+    "WLF00006227",
+    "WLF00004637"
+   ]
+  },
+  {
+   "key": "소득 기준",
+   "ask": "가구 소득이 기준 중위소득 120% 이하인가요?",
+   "ids": [
+    "WLF00005004",
+    "WLF00001119",
+    "WLF00003247"
+   ]
+  }
+ ],
+ "sheet": [
+  {
+   "place": "주민센터",
+   "items": [
+    {
+     "id": "WLF00006224",
+     "name": "저소득층 수도요금감면",
+     "contact": "121"
+    }
+   ]
+  },
+  {
+   "place": "기타",
+   "items": [
+    {
+     "id": "WLF00003213",
+     "name": "인플루엔자 국가예방접종 지원사업",
+     "contact": "1339"
+    }
+   ]
+  }
+ ],
+ "message": "어머니, 주민센터 가실 때 신분증 챙기시고 \"저소득층 수도요금감면 신청하고 싶어요\"라고 말씀하시면 돼요.\n기타: 인플루엔자 국가예방접종 지원사업(1339)\n받으실 수 있는지는 창구에서 최종 확인해요.",
+ "assumptions": [
+  "말씀이 없어서 해당 없다고 본 것: 국가유공자·보훈, 농어업인, 한부모, 조손가구, 다문화, 북한이탈주민, 임신·출산, 영유아자녀 등"
+ ],
+ "models": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite"
+ ],
+ "ms": 129383,
+ "services": [
+  {
+   "id": "WLF00006303",
+   "name": "치매안심재산관리서비스 시범사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006303&wlfareInfoReldBztpCd=01",
+   "benefit": "개인별 재정지원계획에 따른 통상지출 및 특별지출 재산 배분 관리",
+   "dept": "보건복지부 노인건강과",
+   "contact": "1355",
+   "apply": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003238",
+   "name": "의료급여수급권자 일반건강검진비 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003238&wlfareInfoReldBztpCd=01",
+   "benefit": "일반건강검진 및 연령별 맞춤형 의료급여생애전환기검진 제공",
+   "dept": "보건복지부 건강증진과",
+   "contact": "1577-1000",
+   "apply": "담당 시/군/구청 또는 지자체에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00000102",
+   "name": "의료급여(의료급여)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000102&wlfareInfoReldBztpCd=01",
+   "benefit": "요양급여 기준에 따른 의료비 지원",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004639",
+   "name": "전기요금 복지할인",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004639&wlfareInfoReldBztpCd=01",
+   "benefit": "주거용 전기요금 월 2,000원~12,000원 한도 할인 또는 감면",
+   "dept": "기후에너지환경부 전력시장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 한국전력공사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001176",
+   "name": "암검진사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001176&wlfareInfoReldBztpCd=01",
+   "benefit": "6대 암 검진 수검자 본인부담금 10% 지원(무료 검진)",
+   "dept": "보건복지부 질병정책과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 지정암검진기관에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001138",
+   "name": "자활근로(기초, 차상위)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01",
+   "benefit": "자활근로 일자리 제공 및 자활급여(일 29,940원~66,080원) 지급",
+   "dept": "보건복지부 자활정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001177",
+   "name": "장기요양 본인부담금 감경",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001177&wlfareInfoReldBztpCd=01",
+   "benefit": "장기요양 급여이용 본인부담금 40% 또는 60% 감경 지원",
+   "dept": "보건복지부 요양보험제도과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000099",
+   "name": "저소득장애인 진단서 발급비 및 검사비 지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000099&wlfareInfoReldBztpCd=01",
+   "benefit": "진단서 발급비 최대 4만원, 검사비 최대 10만원 지원",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000072",
+   "name": "에너지바우처",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000072&wlfareInfoReldBztpCd=01",
+   "benefit": "전기, 도시가스, 등유, 연탄, LPG 구입 가능한 바우처 차등 지급",
+   "dept": "기후에너지환경부 기후적응과",
+   "contact": "1600-3190",
+   "apply": "거주지 읍/면/동 주민센터, 주민등록상 거주지 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000103",
+   "name": "노인장기요양보험 복지용구 급여",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000103&wlfareInfoReldBztpCd=01",
+   "benefit": "복지용구 구입 및 대여 비용을 1인당 연 최대 160만원 한도 지원",
+   "dept": "보건복지부 요양보험제도과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 복지용구사업소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006196",
+   "name": "자활성공지원금 지급·관리",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006196&wlfareInfoReldBztpCd=01",
+   "benefit": "6개월 근속 시 50만원, 12개월 근속 시 100만원 지급",
+   "dept": "보건복지부 자활정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006291",
+   "name": "요실금 치료지원 사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006291&wlfareInfoReldBztpCd=01",
+   "benefit": "검사비, 약제비, 수술비 등 연 100만원(예외 시 200만원) 실비 지원",
+   "dept": "보건복지부 노인건강과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 관할 시군구 보건소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006278",
+   "name": "서민금융진흥원 소액보험(한부모가정의료보험)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006278&wlfareInfoReldBztpCd=01",
+   "benefit": "보장항목 사고 발생 시 보험금 지급",
+   "dept": "금융위원회 서민금융과",
+   "contact": "1397",
+   "apply": "거주지 읍/면/동 주민센터, 삼성화재해상보험, 메리츠화재해상보험, 현대해상화재보험, DB손해보험, KB손해보험 에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001164",
+   "name": "기초연금",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001164&wlfareInfoReldBztpCd=01",
+   "benefit": "매월 기준연금액(349,700원) 등을 고려하여 기초연금액 차등 지급",
+   "dept": "보건복지부 기초연금과",
+   "contact": "1355",
+   "apply": "담당 시/군/구청 또는 주소지 관할 시군구에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003191",
+   "name": "노인맞춤돌봄서비스",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003191&wlfareInfoReldBztpCd=01",
+   "benefit": "안전지원, 사회참여, 생활교육, 일상생활지원 등 맞춤돌봄 제공",
+   "dept": "보건복지부 노인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001159",
+   "name": "입원 및 격리치료명령 결핵환자 부양가족생활보호비 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001159&wlfareInfoReldBztpCd=01",
+   "benefit": "생계급여 최저 보장 수준의 부양가족생활보호비 지원(1인 월 약 82만원)",
+   "dept": "질병관리청 결핵정책과",
+   "contact": "1339",
+   "apply": "거주지 읍/면/동 주민센터, 주소지 시군구 보건소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004638",
+   "name": "가스요금할인",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004638&wlfareInfoReldBztpCd=01",
+   "benefit": "도시가스 요금 할인(용도·대상별 차등 경감)",
+   "dept": "산업통상부 가스산업과",
+   "contact": "053-670-0114",
+   "apply": "거주지 읍/면/동 주민센터, 복지로에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001169",
+   "name": "의료급여 틀니·치과임플란트",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001169&wlfareInfoReldBztpCd=01",
+   "benefit": "틀니(7년 1회) 및 치과임플란트(평생 2개) 의료급여 지원",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 의료급여기관이 국민건강보험공단 요양기관 정보마당에 전산 등록에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001069",
+   "name": "산재근로자 합병증 등 예방관리",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001069&wlfareInfoReldBztpCd=01",
+   "benefit": "진찰, 약제, 처치, 검사, 물리치료 등 예방관리 진료 지원",
+   "dept": "고용노동부 산재보상정책과",
+   "contact": "1588-0075",
+   "apply": "거주지 읍/면/동 주민센터, 근로복지공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000074",
+   "name": "양곡할인",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000074&wlfareInfoReldBztpCd=01",
+   "benefit": "복지용 쌀 10kg 1포당 2,500원~10,000원에 할인 구매 지원",
+   "dept": "농림축산식품부 식량정책과",
+   "contact": "주소지 행정복지센터",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동 에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003241",
+   "name": "노후긴급자금 대부사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003241&wlfareInfoReldBztpCd=01",
+   "benefit": "연간 연금수령액 2배 이내(최대 1천만원) 긴급 생활안정자금 대부",
+   "dept": "보건복지부 연금급여팀",
+   "contact": "1355",
+   "apply": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000100",
+   "name": "자산형성지원사업(희망저축계좌Ⅰ, Ⅱ)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000100&wlfareInfoReldBztpCd=01",
+   "benefit": "월 10만원 저축 시 정부지원금 매칭(Ⅰ: 30만원, Ⅱ: 10만원)",
+   "dept": "보건복지부 자활정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동 주민센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000888",
+   "name": "영구임대주택공급",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000888&wlfareInfoReldBztpCd=01",
+   "benefit": "시세 30% 수준의 저렴한 임대료로 주택 공급",
+   "dept": "국토교통부 주거복지지원과",
+   "contact": "1600-1004",
+   "apply": "거주지 읍/면/동 주민센터, 시군구, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006227",
+   "name": "유선전화(인터넷요금전화포함), 초고속(인터넷통신)요금감면",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006227&wlfareInfoReldBztpCd=01",
+   "benefit": "통신요금 30~50% 감면 또는 기본료 면제",
+   "dept": "과학기술정보통신부 통신경쟁정책과",
+   "contact": "국번없이 1523",
+   "apply": "거주지 읍/면/동 주민센터, 주민센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004637",
+   "name": "TV수신료 면제",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01",
+   "benefit": "TV수신료 전액 면제",
+   "dept": "방송통신위원회 방송정책기획과",
+   "contact": "1588",
+   "apply": "거주지 읍/면/동 주민센터, KBS 수신료 콜센터 및 관할 사업지사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001184",
+   "name": "암환자의료비지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001184&wlfareInfoReldBztpCd=01",
+   "benefit": "연간 최대 300만원(급여·비급여 본인부담금)",
+   "dept": "보건복지부 질병정책과",
+   "contact": "031-920-2029",
+   "apply": "거주지 읍/면/동 주민센터, 보건소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000055",
+   "name": "통합문화이용권",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01",
+   "benefit": "연 15만 원 지원(청소년/준고령기 1만 원 추가)",
+   "dept": "문화체육관광부 문화정책과",
+   "contact": "1544-3412",
+   "apply": "거주지 읍/면/동 주민센터, 문화누리카드 누리집(mnuri.kr) 및 모바일 앱(본인 인증 후 신청)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000049",
+   "name": "에너지 취약계층 고효율조명기기 무상교체 지원(취약계층 에너지복지사업)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000049&wlfareInfoReldBztpCd=01",
+   "benefit": "저효율 조명기기를 고효율 LED 조명기기로 100% 무상 교체",
+   "dept": "기후에너지환경부 기후적응과",
+   "contact": "02-6913-2140",
+   "apply": "담당 시/군/구청 또는 한국에너지재단에서 보장 결정"
+  },
+  {
+   "id": "WLF00001128",
+   "name": "저소득층에너지효율개선",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001128&wlfareInfoReldBztpCd=01",
+   "benefit": "단열, 창호, 바닥공사 및 고효율 보일러·에어컨 보급",
+   "dept": "기후에너지환경부 기후적응과",
+   "contact": "1670-7653",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동 주민센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003171",
+   "name": "의료급여본인부담면제",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003171&wlfareInfoReldBztpCd=01",
+   "benefit": "외래 진료 시 본인부담금 전액 면제",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "담당 시/군/구청 또는 시군구에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003190",
+   "name": "의료급여(의료급여대지급금지원)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003190&wlfareInfoReldBztpCd=01",
+   "benefit": "20만원 초과 금액 중 승인된 금액 지원",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003273",
+   "name": "의료급여(본인부담 보상금)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003273&wlfareInfoReldBztpCd=01",
+   "benefit": "1개월 본인부담금 초과액의 50% 보상",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003257",
+   "name": "이동통신요금감면",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003257&wlfareInfoReldBztpCd=01",
+   "benefit": "기본료 및 통화료 35~50% 감면(종류별 상이)",
+   "dept": "과학기술정보통신부 통신경쟁정책과",
+   "contact": "(이동전화) 국번없이 1523",
+   "apply": "거주지 읍/면/동 주민센터, 주민센터, 통신사업자, 정부24시  또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006226",
+   "name": "저소득층, 사회적 배려대상 및 다자녀가구 지역난방 열요금 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006226&wlfareInfoReldBztpCd=01",
+   "benefit": "월 4,000원~10,000원 지원",
+   "dept": "기후에너지환경부 열산업혁신과",
+   "contact": "1688-2488",
+   "apply": "거주지 읍/면/동 주민센터, 한국지역난방공사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003267",
+   "name": "장제급여",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003267&wlfareInfoReldBztpCd=01",
+   "benefit": "1구당 80만원 지급",
+   "dept": "보건복지부 기초생활보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000087",
+   "name": "지방세 비과세감면(주민세, 취득세, 자동차세, 재산세, 지역자원시설세 등)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000087&wlfareInfoReldBztpCd=01",
+   "benefit": "주민세, 취득세, 자동차세 등 지방세 비과세 및 감면",
+   "dept": "행정안전부 지방세특례제도과",
+   "contact": "02-2100-3399",
+   "apply": "거주지 읍/면/동 주민센터, 시군구 세무부서로 비과세 및 감면 신청에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000946",
+   "name": "산림복지서비스이용권",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000946&wlfareInfoReldBztpCd=01",
+   "benefit": "산림복지시설 이용 바우처 1인당 연 10만원 지원",
+   "dept": "산림청 산림복지교육과",
+   "contact": "1544-3228",
+   "apply": "거주지 읍/면/동 주민센터, 한국산림복지진흥원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003202",
+   "name": "의료급여(본인부담 상한금)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003202&wlfareInfoReldBztpCd=01",
+   "benefit": "기준 초과 본인부담금 전액 환급(1종 매월 5만원, 2종 연 80만원)",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003218",
+   "name": "의료급여(의료급여건강생활유지비)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003218&wlfareInfoReldBztpCd=01",
+   "benefit": "1인당 매월 건강생활유지비 6천원 지원",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "담당 시/군/구청 또는 시군구에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00006224",
+   "name": "저소득층 수도요금감면",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006224&wlfareInfoReldBztpCd=01",
+   "benefit": "수도요금 감면 혜택(지자체별 상이)",
+   "dept": "기후에너지환경부 수도기획과",
+   "contact": "121",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000923",
+   "name": "의료급여 중증질환, 희귀질환 및 중증난치질환자 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000923&wlfareInfoReldBztpCd=01",
+   "benefit": "급여비용 본인부담 면제, 의료급여 1종 수급권 자격 부여",
+   "dept": "보건복지부 기초의료보장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006333",
+   "name": "건강보험 산정특례",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006333&wlfareInfoReldBztpCd=01",
+   "benefit": "외래 및 입원 진료 시 본인부담률 경감(0~10%)",
+   "dept": "보건복지부 보험급여과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003213",
+   "name": "인플루엔자 국가예방접종 지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003213&wlfareInfoReldBztpCd=01",
+   "benefit": "인플루엔자 예방접종 1회(일부 어린이 2회) 무료 지원",
+   "dept": "질병관리청 예방접종관리과",
+   "contact": "1339",
+   "apply": "담당 시/군/구청 또는 시도 및 시군구에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00001155",
+   "name": "노인일자리 및 사회활동 지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001155&wlfareInfoReldBztpCd=01",
+   "benefit": "유형별로 월 29만원 또는 63.4만원 등 지급",
+   "dept": "보건복지부 노인지원과",
+   "contact": "1544-3388",
+   "apply": "거주지 읍/면/동 주민센터, 기초자치단체 및 민간일자리 수행기관 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003264",
+   "name": "지역사회 통합건강증진사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003264&wlfareInfoReldBztpCd=01",
+   "benefit": "건강증진 교육·상담, 영양식품, 철분제, 엽산제, 금연보조제 등 지원",
+   "dept": "보건복지부 건강정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 보건소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006229",
+   "name": "국민내일배움카드제 직업훈련지원(훈련비, 훈련장려금)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006229&wlfareInfoReldBztpCd=01",
+   "benefit": "5년간 300만~500만 원 한도 내 훈련비 지원 및 훈련장려금 지급",
+   "dept": "고용노동부 인적자원개발과",
+   "contact": "1350",
+   "apply": "거주지 읍/면/동 주민센터, 고용노동부 소속기관(관할 고용복지플러스센터) 에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001100",
+   "name": "큰글자책 보급 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001100&wlfareInfoReldBztpCd=01",
+   "benefit": "공공도서관에 큰 글자책 보급 및 연계 프로그램 제공",
+   "dept": "문화체육관광부 도서관정책기획단",
+   "contact": "044-203-2628",
+   "apply": "담당 시/군/구청 또는 해당없음에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00006238",
+   "name": "고령자 계속고용장려금",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006238&wlfareInfoReldBztpCd=01",
+   "benefit": "계속고용 근로자 1인당 월 30만~40만원 지원(최대 3년)",
+   "dept": "고용노동부 고령사회인력정책과",
+   "contact": "1350",
+   "apply": "거주지 읍/면/동 주민센터, 고용노동부 고용센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004648",
+   "name": "(산재근로자)케어센터지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004648&wlfareInfoReldBztpCd=01",
+   "benefit": "간병, 건강지원, 취미·여가 서비스 제공",
+   "dept": "고용노동부 산재보상정책과",
+   "contact": "031-359-0515",
+   "apply": "거주지 읍/면/동 주민센터, 근로복지공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000047",
+   "name": "고혈압·당뇨병 등록관리사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000047&wlfareInfoReldBztpCd=01",
+   "benefit": "65세 이상 진료비·약제비 일부 지원 및 교육·상담 제공",
+   "dept": "질병관리청 만성질환예방과",
+   "contact": "1339",
+   "apply": "거주지 읍/면/동 주민센터, 참여의원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004660",
+   "name": "고령자 고용지원금",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004660&wlfareInfoReldBztpCd=01",
+   "benefit": "고령자 증가 1인당 분기별 30만원(최대 2년)",
+   "dept": "고용노동부 고령사회인력정책과",
+   "contact": "1350",
+   "apply": "거주지 읍/면/동 주민센터, 고용노동부 고용센터  에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000050",
+   "name": "무공영예수당",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000050&wlfareInfoReldBztpCd=01",
+   "benefit": "훈격에 따라 월 550,000원~570,000원 차등 지급",
+   "dept": "국가보훈부 보상정책과",
+   "contact": "1577-0606",
+   "apply": "거주지 읍/면/동 주민센터, 보훈(지)청에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001108",
+   "name": "주택담보노후연금보증",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001108&wlfareInfoReldBztpCd=01",
+   "benefit": "주택연금 매달 지급 및 종신거주 보장, 세제혜택",
+   "dept": "금융위원회 금융정책과",
+   "contact": "1688-8114",
+   "apply": "거주지 읍/면/동 주민센터, 한국주택금융공사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000069",
+   "name": "보훈원 양로지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000069&wlfareInfoReldBztpCd=01",
+   "benefit": "입소 시 의식주 및 의료서비스 제공, 사망 시 안장 지원",
+   "dept": "국가보훈부 복지서비스과",
+   "contact": "031-250-1521",
+   "apply": "거주지 읍/면/동 주민센터, 한국보훈복지의료공단 보훈원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003280",
+   "name": "전립선등 노인성질환 예방관리",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003280&wlfareInfoReldBztpCd=01",
+   "benefit": "조기 검진, 진료상담 무료 지원",
+   "dept": "보건복지부 건강정책과",
+   "contact": "02-534-2214",
+   "apply": "담당 시/군/구청 또는 사업수행기관에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003240",
+   "name": "평생교육이용권 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01",
+   "benefit": "연간 35만원 이내 평생교육 바우처 제공",
+   "dept": "교육부 평생학습정책과",
+   "contact": "1600-3005",
+   "apply": "거주지 읍/면/동 주민센터, 17개 광역지자체에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001179",
+   "name": "노인 무릎인공관절 수술 지원 사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001179&wlfareInfoReldBztpCd=01",
+   "benefit": "무릎인공관절 수술비 120만원 한도 실비 지원",
+   "dept": "보건복지부 노인건강과",
+   "contact": "02-711-6599",
+   "apply": "거주지 읍/면/동 주민센터, 보건소에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006265",
+   "name": "연탄쿠폰",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006265&wlfareInfoReldBztpCd=01",
+   "benefit": "연 1회 472,000원(25년 기준) 연탄쿠폰 지급",
+   "dept": "산업통상자원부 석탄산업과",
+   "contact": "1670-7653",
+   "apply": "담당 시/군/구청 또는 한국광해광업공단에서 대상자에게 서비스 제공"
+  },
+  {
+   "id": "WLF00005004",
+   "name": "치매검사비 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005004&wlfareInfoReldBztpCd=01",
+   "benefit": "진단검사 15만원, 감별검사 8~11만원 상한 지원",
+   "dept": "보건복지부 노인건강과",
+   "contact": "1899-9988",
+   "apply": "거주지 읍/면/동 주민센터, 치매안심센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003194",
+   "name": "시설급여",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003194&wlfareInfoReldBztpCd=01",
+   "benefit": "노인요양시설 입소 및 신체활동 지원, 급여비용의 20% 본인부담",
+   "dept": "보건복지부 요양보험제도과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003248",
+   "name": "재가급여",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003248&wlfareInfoReldBztpCd=01",
+   "benefit": "방문요양·목욕·간호 등 서비스 제공, 급여비용의 15% 본인부담",
+   "dept": "보건복지부 요양보험제도과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001111",
+   "name": "취약지역 어르신 문화누림",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001111&wlfareInfoReldBztpCd=01",
+   "benefit": "노인 대상 연령대별 맞춤형 문화프로그램 기획 및 운영 지원",
+   "dept": "문화체육관광부 지역문화정책과",
+   "contact": "02-704-4332",
+   "apply": "담당 시/군/구청 또는 한국문화원연합회에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00001093",
+   "name": "독거노인·장애인 응급안전안심서비스",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001093&wlfareInfoReldBztpCd=01",
+   "benefit": "화재·활동센서, 응급호출기 설치 및 응급상황 모니터링·안전확인 제공",
+   "dept": "보건복지부 노인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구 수행기관에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003244",
+   "name": "국민임대주택공급",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003244&wlfareInfoReldBztpCd=01",
+   "benefit": "시세 60~80% 수준의 임대료로 주택 공급",
+   "dept": "국토교통부 주거복지지원과",
+   "contact": "1600-1004",
+   "apply": "거주지 읍/면/동 주민센터, 한국토지주택공사, 지방공사, 주택관리공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001119",
+   "name": "차상위본인부담경감대상자지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001119&wlfareInfoReldBztpCd=01",
+   "benefit": "병원 진료 시 의료급여 수준 본인부담금 적용 및 건강보험료 전액 지원",
+   "dept": "보건복지부 보험정책과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006295",
+   "name": "마을변호사",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006295&wlfareInfoReldBztpCd=01",
+   "benefit": "전화, 팩스, 이메일 또는 방문을 통한 무료 법률 상담 지원",
+   "dept": "법무부 법무과",
+   "contact": "읍·면·동 행정복지센터 개별 문의",
+   "apply": "담당 시/군/구청 또는 법무부에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00006308",
+   "name": "무료법률상담",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006308&wlfareInfoReldBztpCd=01",
+   "benefit": "민사소송, 임대차, 개인회생·파산 등 무료법률상담 지원",
+   "dept": "법무부 인권구조과",
+   "contact": "132",
+   "apply": "거주지 읍/면/동 주민센터, 대한변협 법률구조재단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003179",
+   "name": "긴급복지 의료지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003179&wlfareInfoReldBztpCd=01",
+   "benefit": "의료비 지원",
+   "dept": "보건복지부 기초생활보장과",
+   "contact": "129",
+   "apply": "담당 시/군/구청 또는 시군구에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003247",
+   "name": "재난적의료비 지원 사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003247&wlfareInfoReldBztpCd=01",
+   "benefit": "본인부담 의료비의 50~80% 지원(연간 최대 5천만원)",
+   "dept": "보건복지부 필수의료총괄과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  }
+ ],
+ "steps": [
+  {
+   "stage": "start",
+   "count": 461,
+   "msg": "복지로 중앙부처 서비스 461개"
+  },
+  {
+   "stage": "understand",
+   "msg": "70세 여성, 아버지와 동거 중이며 작년 유방암 수술 이력 있음, 수급 혜택 없음",
+   "ms": 3239,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "stage": "rules",
+   "count": 138,
+   "msg": "나이·신분 조건으로 323개 제외"
+  },
+  {
+   "stage": "screen",
+   "count": 69,
+   "msg": "대상 요약을 대조해 69개 남김",
+   "ms": 1536,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "stage": "deep",
+   "count": 2,
+   "msg": "선정기준 원문을 읽고 맞춤 해당 2개, 확인 필요 43개, 누구나 이용 4개",
+   "ms": 39658
+  }
+ ],
+ "_wall": 129.4
+}

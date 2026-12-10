@@ -1,0 +1,914 @@
+{
+ "profile": {
+  "who": "아버지",
+  "age": 67,
+  "sex": "남",
+  "summary": "67세 남성, 어머니와 두 분이 월세 거주, 청각장애(경증) 및 부부 기초연금 수급 중",
+  "facts": {
+   "기초연금": true,
+   "장애인": true,
+   "독거": false
+  },
+  "conditions": [
+   "청각장애(심하지 않은 장애)"
+  ],
+  "receiving": [
+   "기초연금"
+  ],
+  "notes": [
+   "어머니와 두 분이 월세 거주"
+  ]
+ },
+ "funnel": {
+  "total": 461,
+  "afterRules": 177,
+  "screened": 40,
+  "yes": 8,
+  "check": 15
+ },
+ "receiving": [
+  {
+   "id": "WLF00001164",
+   "name": "기초연금"
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "WLF00006303",
+   "verdict": "해당 없음",
+   "why": "기초연금 수급자이나 치매 또는 경도인지장애 진단을 받지 않아 대상이 아닙니다.",
+   "quote": "치매환자, 경도인지장애진단자 등 재산관리 위험이 있거나",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004639",
+   "verdict": "해당 없음",
+   "why": "경증 장애인이며 기초생활수급자나 차상위계층에 해당하지 않습니다.",
+   "quote": "장애인복지법에 의한 1~3급 장애인",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000057",
+   "verdict": "확인 필요",
+   "why": "무주택세대구성원이며 소득과 자산 기준 충족 여부를 확인해야 합니다.",
+   "quote": "해당 세대의 소득 및 보유자산이 국토교통부장관이 정하는 기준 이하인 자",
+   "quoteOk": false,
+   "ask": "월 소득이 기준 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00006250",
+   "verdict": "해당 없음",
+   "why": "시범사업 대상 10개 군 지역 거주자가 아닙니다.",
+   "quote": "시범사업 대상지역 10개 군에서 실거주하고 있는 주민",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000104",
+   "verdict": "해당",
+   "why": "등록된 청각장애인으로 시청각장애인 TV 보급 대상에 해당합니다.",
+   "quote": "보건복지부 등록 시각·청각장애인 또는 국가보훈부 등록 눈·귀 상이등급자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000099",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자나 차상위계층에 해당하지 않아 진단서 발급비 지원을 받을 수 없습니다.",
+   "quote": "신규 장애인 등록이 필요한 기초생활수급자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000072",
+   "verdict": "해당 없음",
+   "why": "기초생활수급자에 해당하지 않아 에너지바우처 소득 기준을 충족하지 않습니다.",
+   "quote": "국민기초생활보장법에 따른 생계, 의료, 주거, 교육 급여 중 하나",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003217",
+   "verdict": "해당",
+   "why": "등록 장애인으로서 자립생활지원센터 서비스를 이용할 수 있습니다.",
+   "quote": "서비스 대상은 모든 장애인으로 하며",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001150",
+   "verdict": "해당 없음",
+   "why": "발달장애(지적·자폐성)가 아닌 청각장애가 있어 대상이 아닙니다.",
+   "quote": "발달장애인 및 발달장애인의 가족을 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003173",
+   "verdict": "해당",
+   "why": "67세 등록 장애인으로 장애인스포츠강좌이용권 연령 및 장애 기준에 맞습니다.",
+   "quote": "5세~69세 등록 장애인을 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004638",
+   "verdict": "해당 없음",
+   "why": "중증 장애인이 아니며 기초생활수급자나 차상위계층에 해당하지 않습니다.",
+   "quote": "장애의 정도가 심한 장애인",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00005853",
+   "verdict": "해당 없음",
+   "why": "활동지원서비스 등 4대 바우처 수급자가 아니어서 개인예산제 대상이 아닙니다.",
+   "quote": "장애인활동지원서비스, 발달장애인서비스, 발달재활서비스 수급자",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001143",
+   "verdict": "해당 없음",
+   "why": "시각장애가 아닌 청각장애를 가지고 있어 대상이 아닙니다.",
+   "quote": "시각장애인을 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000068",
+   "verdict": "해당 없음",
+   "why": "사업주가 아닌 일반 장애인 개인입니다.",
+   "quote": "장애인을 고용하여 사업을 운영하고 있거나",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006260",
+   "verdict": "확인 필요",
+   "why": "등록장애인이므로 가구 소득이 월평균 소득 이하인지 확인이 필요합니다.",
+   "quote": "등록장애인 가구의 소득이 전년도 도시근로자 가구당 월평균 소득액 이하",
+   "quoteOk": true,
+   "ask": "가구 소득이 월평균 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00001153",
+   "verdict": "확인 필요",
+   "why": "청각장애인으로 보조견이 필요한 장애인 지원 대상에 포함됩니다.",
+   "quote": "청각장애인, 지체장애인 등 보조견이 필요한 장애인을 지원",
+   "quoteOk": false,
+   "ask": "자격 조건을 주민센터에서 확인해 보세요",
+   "askKey": "원문 확인",
+   "general": false
+  },
+  {
+   "id": "WLF00006251",
+   "verdict": "해당",
+   "why": "등록 장애인으로서 중증장애인확인서 발급 대상에 해당합니다.",
+   "quote": "등록 장애인 대상",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001090",
+   "verdict": "해당 없음",
+   "why": "장애인을 고용하는 사업주가 아닌 일반 장애인 근로자(또는 미취업자)입니다.",
+   "quote": "장애인을 고용한 사업주를 지원합니다.",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001134",
+   "verdict": "해당",
+   "why": "지역사회 등록 장애인으로 공공재활 프로그램 이용이 가능합니다.",
+   "quote": "지역사회 장애인으로 공공재활 프로그램이 필요한 사람",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003181",
+   "verdict": "해당 없음",
+   "why": "의료급여 수급권자나 차상위 본인부담 경감대상자가 아닙니다.",
+   "quote": "의료급여법에 의한 의료급여 2종 수급권자인 등록장애인",
+   "quoteOk": false,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00000027",
+   "verdict": "확인 필요",
+   "why": "청각장애가 있으나 운전면허 조건 확인이 필요합니다.",
+   "quote": "운전면허에 아래의 조건 1개 이상 표기된 사람",
+   "quoteOk": true,
+   "ask": "운전면허에 보조기기 등 조건이 표기되어 있나요?",
+   "askKey": "운전면허 조건",
+   "general": false
+  },
+  {
+   "id": "WLF00001151",
+   "verdict": "해당 없음",
+   "why": "후천적 시력을 잃은 시각장애인이 아니므로 대상이 아닙니다.",
+   "quote": "후천적 요인으로 인해 중도에 시력을 잃은 중도시각장애인을 지원",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00003174",
+   "verdict": "확인 필요",
+   "why": "장애인 창업 예정이거나 업종전환자인지 확인이 필요합니다.",
+   "quote": "장애인(국가유공자 중 상이자 포함) 예비창업자와 업종전환자를 지원",
+   "quoteOk": true,
+   "ask": "창업을 준비 중이거나 업종을 전환할 계획이신가요?",
+   "askKey": "창업 계획",
+   "general": false
+  },
+  {
+   "id": "WLF00001133",
+   "verdict": "해당",
+   "why": "장애인 건강검진기관을 이용할 수 있는 대상에 해당합니다.",
+   "quote": "장애인 건강검진 기관을 지정하여 지원하고 있으며, 노인 등 거동이 불편한 분들도 이용",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00001063",
+   "verdict": "확인 필요",
+   "why": "부부합산 순자산과 소득 또는 우대형 조건 확인이 필요합니다.",
+   "quote": "부부합산 순자산 3.45억원 이하 무주택 세대주",
+   "quoteOk": true,
+   "ask": "부부합산 순자산이 3.45억원 이하인가요?",
+   "askKey": "자산 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00000047",
+   "verdict": "확인 필요",
+   "why": "거주 지역이 사업 시행 지역에 포함되는지 확인이 필요합니다.",
+   "quote": "주민등록상 사업지역(19개 시군구)에 거주하는 30세 이상 고혈압·당뇨병 환자",
+   "quoteOk": true,
+   "ask": "거주하시는 곳이 해당 지원 사업 지역인가요?",
+   "askKey": "거주 지역",
+   "general": false
+  },
+  {
+   "id": "WLF00003189",
+   "verdict": "해당 없음",
+   "why": "직업적응훈련 등이 필요한 15세 이상 등록장애인 중 구직 활동 대상에 해당하지 않습니다.",
+   "quote": "15세 이상 등록장애인을 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006290",
+   "verdict": "확인 필요",
+   "why": "경상남도 거주 여부와 소득·신용평점 기준 확인이 필요합니다.",
+   "quote": "주민등록상 경상남도 90일 이상 연속 거주자",
+   "quoteOk": true,
+   "ask": "경상남도에 90일 이상 연속으로 거주하고 계신가요?",
+   "askKey": "거주지",
+   "general": false
+  },
+  {
+   "id": "WLF00000888",
+   "verdict": "확인 필요",
+   "why": "소득인정액이 영구임대 자산요건 및 기준에 맞는지 확인이 필요합니다.",
+   "quote": "장애인등록증이 교부된 자로서 전년도 도시근로자 가구당 월평균소득의 70%이하",
+   "quoteOk": false,
+   "ask": "가구 소득이 전년도 도시근로자 월평균소득의 70% 이하인가요?",
+   "askKey": "소득 기준",
+   "general": false
+  },
+  {
+   "id": "WLF00000035",
+   "verdict": "확인 필요",
+   "why": "개발제한구역 지정 당시 거주자 또는 세대인지 확인이 필요합니다.",
+   "quote": "개발제한구역 지정당시거주자",
+   "quoteOk": false,
+   "ask": "개발제한구역 지정 당시부터 계속 거주하고 계신가요?",
+   "askKey": "거주 요건",
+   "general": false
+  },
+  {
+   "id": "WLF00005034",
+   "verdict": "확인 필요",
+   "why": "만성질환 또는 장애 관리를 위해 주치의 의료기관에 신청했는지 확인이 필요합니다.",
+   "quote": "만성질환 또는 장애에 대한 건강관리를 받고자 건강 주치의가 소속된 의료기관을 방문",
+   "quoteOk": true,
+   "ask": "주치의 의료기관을 방문하여 신청 절차를 거치셨나요?",
+   "askKey": "주치의 신청",
+   "general": false
+  },
+  {
+   "id": "WLF00006227",
+   "verdict": "확인 필요",
+   "why": "장애인복지법에 따른 등록 장애인으로 통신요금 감면 대상에 해당합니다.",
+   "quote": "장애인 복지법에 의한 장애인",
+   "quoteOk": false,
+   "ask": "자격 조건을 주민센터에서 확인해 보세요",
+   "askKey": "원문 확인",
+   "general": false
+  },
+  {
+   "id": "WLF00001167",
+   "verdict": "해당 없음",
+   "why": "창업 3년 미만 기업 또는 예비창업자가 아니므로 대상이 아닙니다.",
+   "quote": "창업 3년 미만 장애인기업 및 장애인 예비창업자를 지원",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004637",
+   "verdict": "확인 필요",
+   "why": "장애인복지법에 따라 등록된 청각장애인이므로 TV수신료 면제 대상입니다.",
+   "quote": "장애인복지법에 따라 등록된 시각ㆍ청각장애인이 생활하는 가정의 수상기",
+   "quoteOk": false,
+   "ask": "자격 조건을 주민센터에서 확인해 보세요",
+   "askKey": "원문 확인",
+   "general": false
+  },
+  {
+   "id": "WLF00006299",
+   "verdict": "해당",
+   "why": "등록 장애인이므로 지역장애인보건의료센터 이용 대상에 해당합니다.",
+   "quote": "'장애인' 및 '손상'이나 질병발생 후 완전한 회복이 어려워 일정기간 내 장애인이 될 것으로 예상되는 자",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00006311",
+   "verdict": "해당",
+   "why": "장애인 대상에 포함되는 법문화교육 일반 서비스입니다.",
+   "quote": "다문화가족, 북한이탈주민, 장애인, 농업인, 청소년 등을 대상으로 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": true
+  },
+  {
+   "id": "WLF00000036",
+   "verdict": "확인 필요",
+   "why": "월세 거주 중이나 비주택 거주자 및 공공임대 입주자격 충족 여부 확인이 필요합니다.",
+   "quote": "공공임대주택 입주자격을 갖춘 비주택거주자를 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": "현재 쪽방, 고시원 등 비주택에 거주하고 계신가요?",
+   "askKey": "거주 형태",
+   "general": false
+  },
+  {
+   "id": "WLF00003210",
+   "verdict": "해당 없음",
+   "why": "장애인 기업 등록증을 보유한 기업을 운영하고 있지 않아 대상이 아닙니다.",
+   "quote": "장애인 기업 등록증을 보유한 기업을 대상으로 합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  },
+  {
+   "id": "WLF00004655",
+   "verdict": "확인 필요",
+   "why": "만 67세로 연령 기준(69세 이하)은 충족하나 취업성공패키지 참여 의사 및 상담 확인이 필요합니다.",
+   "quote": "취업을 희망하는 만 18세 이상~69세 이하 장애인",
+   "quoteOk": false,
+   "ask": "현재 적극적으로 취업을 희망하고 계신가요?",
+   "askKey": "취업 희망",
+   "general": false
+  },
+  {
+   "id": "WLF00006257",
+   "verdict": "해당",
+   "why": "장애인복지법상 등록 장애인으로 건강보험료 경감 대상에 해당합니다.",
+   "quote": "가입자 중 장애인복지법상의 등록 장애인을 대상으로 지원합니다.",
+   "quoteOk": true,
+   "ask": null,
+   "askKey": null,
+   "general": false
+  }
+ ],
+ "questions": [
+  {
+   "key": "소득 기준",
+   "ask": "월 소득이 기준 이하인가요?",
+   "ids": [
+    "WLF00000057",
+    "WLF00006260",
+    "WLF00000888"
+   ]
+  },
+  {
+   "key": "원문 확인",
+   "ask": "자격 조건을 주민센터에서 확인해 보세요",
+   "ids": [
+    "WLF00001153",
+    "WLF00006227",
+    "WLF00004637"
+   ]
+  }
+ ],
+ "sheet": [
+  {
+   "place": "주민센터",
+   "items": [
+    {
+     "id": "WLF00000104",
+     "name": "시각·청각장애인용 TV 보급사업",
+     "contact": "1688-4596"
+    },
+    {
+     "id": "WLF00003217",
+     "name": "장애인자립생활지원센터 지원",
+     "contact": "129"
+    },
+    {
+     "id": "WLF00003173",
+     "name": "장애인스포츠강좌이용권 지원",
+     "contact": "1551-0078"
+    },
+    {
+     "id": "WLF00006251",
+     "name": "중증장애인확인서 발급",
+     "contact": "1588-1519"
+    },
+    {
+     "id": "WLF00001133",
+     "name": "장애인 건강검진기관 지원",
+     "contact": "129"
+    },
+    {
+     "id": "WLF00006299",
+     "name": "지역장애인보건의료센터",
+     "contact": "129"
+    },
+    {
+     "id": "WLF00006257",
+     "name": "장애인 건강보험료 경감",
+     "contact": "1577-1000"
+    }
+   ]
+  },
+  {
+   "place": "기타",
+   "items": [
+    {
+     "id": "WLF00001134",
+     "name": "권역재활병원 공공재활프로그램 운영지원",
+     "contact": "044-202-3191/3193"
+    }
+   ]
+  }
+ ],
+ "message": "아버지, 주민센터 가실 때 신분증 챙기시고 \"시각·청각장애인용 TV 보급사업, 장애인자립생활지원센터 지원, 장애인스포츠강좌이용권 지원, 중증장애인확인서 발급 신청하고 싶어요\"라고 말씀하시면 돼요.\n기타: 권역재활병원 공공재활프로그램 운영지원(044-202-3191/3193)\n받으실 수 있는지는 창구에서 최종 확인해요.",
+ "assumptions": [
+  "말씀이 없어서 해당 없다고 본 것: 국가유공자·보훈, 농어업인, 한부모, 조손가구, 다문화, 북한이탈주민, 임신·출산, 영유아자녀 등"
+ ],
+ "models": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "ms": 59069,
+ "services": [
+  {
+   "id": "WLF00006303",
+   "name": "치매안심재산관리서비스 시범사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006303&wlfareInfoReldBztpCd=01",
+   "benefit": "개인별 재정지원계획에 따른 통상지출 및 특별지출 재산 배분 관리",
+   "dept": "보건복지부 노인건강과",
+   "contact": "1355",
+   "apply": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004639",
+   "name": "전기요금 복지할인",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004639&wlfareInfoReldBztpCd=01",
+   "benefit": "주거용 전기요금 월 2,000원~12,000원 한도 할인 또는 감면",
+   "dept": "기후에너지환경부 전력시장과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 한국전력공사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000057",
+   "name": "공공분양",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01",
+   "benefit": "공공분양주택 또는 분양전환공공임대주택 분양·공급",
+   "dept": "국토교통부 주택공급정책과",
+   "contact": "1600-1004",
+   "apply": "거주지 읍/면/동 주민센터, 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006250",
+   "name": "농어촌 기본소득 시범사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006250&wlfareInfoReldBztpCd=01",
+   "benefit": "개인당 월 15만원 상당 지역사랑상품권 지급",
+   "dept": "농림축산식품부 농촌소득정책과",
+   "contact": "110",
+   "apply": "거주지 읍/면/동 주민센터, 읍면행정복지센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000104",
+   "name": "시각·청각장애인용 TV 보급사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000104&wlfareInfoReldBztpCd=01",
+   "benefit": "시각·청각장애인용 TV 1대 보급(저소득 무료, 일반 자부담 10만원)",
+   "dept": "방송통신위원회 미디어다양성정책과",
+   "contact": "1688-4596",
+   "apply": "거주지 읍/면/동 주민센터, 주소지 관할 주민센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000099",
+   "name": "저소득장애인 진단서 발급비 및 검사비 지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000099&wlfareInfoReldBztpCd=01",
+   "benefit": "진단서 발급비 최대 4만원, 검사비 최대 10만원 지원",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000072",
+   "name": "에너지바우처",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000072&wlfareInfoReldBztpCd=01",
+   "benefit": "전기, 도시가스, 등유, 연탄, LPG 구입 가능한 바우처 차등 지급",
+   "dept": "기후에너지환경부 기후적응과",
+   "contact": "1600-3190",
+   "apply": "거주지 읍/면/동 주민센터, 주민등록상 거주지 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003217",
+   "name": "장애인자립생활지원센터 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003217&wlfareInfoReldBztpCd=01",
+   "benefit": "포괄적인 자립생활 정보제공 및 역량강화 지원",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 중증장애인자립생활지원센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001150",
+   "name": "발달장애인 가족휴식지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001150&wlfareInfoReldBztpCd=01",
+   "benefit": "힐링캠프 및 테마여행 참가비 1인당 최대 24만원 지원",
+   "dept": "보건복지부 장애인서비스과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 사업 수행 선정 공모에 선정된 수행기관에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003173",
+   "name": "장애인스포츠강좌이용권 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01",
+   "benefit": "1인당 매월 11만원 범위 내 스포츠강좌 수강료 12개월간 지원",
+   "dept": "문화체육관광부 장애인체육과",
+   "contact": "1551-0078",
+   "apply": "거주지 읍/면/동 주민센터, 국민체육진흥공단(온라인신청) 및 시군구 주민센터(방문신청)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004638",
+   "name": "가스요금할인",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004638&wlfareInfoReldBztpCd=01",
+   "benefit": "도시가스 요금 할인(용도·대상별 차등 경감)",
+   "dept": "산업통상부 가스산업과",
+   "contact": "053-670-0114",
+   "apply": "거주지 읍/면/동 주민센터, 복지로에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00005853",
+   "name": "장애인 개인예산제 운영",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005853&wlfareInfoReldBztpCd=01",
+   "benefit": "4개 바우처 급여량의 20% 이내에서 개인예산제 서비스 이용",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001143",
+   "name": "시각장애인음악재활센터지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001143&wlfareInfoReldBztpCd=01",
+   "benefit": "점자악보 보급 및 음악재활아카데미 등 음악재활 프로그램 지원",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "02-880-0500",
+   "apply": "담당 시/군/구청 또는 실로암시각장애인복지관에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00000068",
+   "name": "장애인고용증진융자",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000068&wlfareInfoReldBztpCd=01",
+   "benefit": "장애인 고용시설 설치·구입비 융자(사업주당 최대 15억원)",
+   "dept": "고용노동부 장애인고용과",
+   "contact": "1588-1519",
+   "apply": "거주지 읍/면/동 주민센터, 한국장애인고용공단 지역본부 및 지사(전국 20개)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006260",
+   "name": "장애인 주택개조사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006260&wlfareInfoReldBztpCd=01",
+   "benefit": "출입로 개보수, 경사로, 화장실 이전 등 주택 내 편의시설 맞춤 설치",
+   "dept": "국토교통부 주거복지정책과",
+   "contact": "1599-0001",
+   "apply": "담당 시/군/구청 또는 시.군(각 광역 및 기초 지방정부)에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00001153",
+   "name": "장애인보조견전문훈련기관지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001153&wlfareInfoReldBztpCd=01",
+   "benefit": "장애인 보조견 훈련, 보급, 사후관리 및 홍보 지원",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "031-691-7782",
+   "apply": "담당 시/군/구청 또는 공모중에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00006251",
+   "name": "중증장애인확인서 발급",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006251&wlfareInfoReldBztpCd=01",
+   "benefit": "중증장애인 여부를 확인하는 서류 발급",
+   "dept": "고용노동부 장애인고용과",
+   "contact": "1588-1519",
+   "apply": "거주지 읍/면/동 주민센터, 한국장애인고용공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001090",
+   "name": "장애인고용장려금",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001090&wlfareInfoReldBztpCd=01",
+   "benefit": "장애 정도 및 성별에 따라 1인당 월 35만원~90만원 지급",
+   "dept": "고용노동부 장애인고용과",
+   "contact": "1588-1519",
+   "apply": "거주지 읍/면/동 주민센터, 한국장애인고용공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001134",
+   "name": "권역재활병원 공공재활프로그램 운영지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001134&wlfareInfoReldBztpCd=01",
+   "benefit": "건강증진, 소아청소년 재활 등 맞춤형 공공재활 프로그램 제공",
+   "dept": "보건복지부 장애인건강과",
+   "contact": "044-202-3191/3193",
+   "apply": "담당 시/군/구청 또는 권역재활병원에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003181",
+   "name": "장애인의료비지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003181&wlfareInfoReldBztpCd=01",
+   "benefit": "의료기관 이용 시 발생하는 의료비 급여 항목 본인부담금 지원",
+   "dept": "보건복지부 장애인건강과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 의료기관(본인부담금 사전차감)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000027",
+   "name": "장애인 운전교육 사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000027&wlfareInfoReldBztpCd=01",
+   "benefit": "장내기능(8시간), 도로주행(8시간), 도로연수(8시간) 등 무료 교육",
+   "dept": "보건복지부 장애예방운전지원과",
+   "contact": "02-901-1553",
+   "apply": "거주지 읍/면/동 주민센터, 국립재활원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001151",
+   "name": "중도시각장애인재활훈련지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001151&wlfareInfoReldBztpCd=01",
+   "benefit": "중도시각장애인 대상 맞춤형 재활 및 교육 프로그램 실시",
+   "dept": "보건복지부 장애인정책과",
+   "contact": "02-799-1054",
+   "apply": "담당 시/군/구청 또는 한국시각장애인연합회에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00003174",
+   "name": "장애인창업육성",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003174&wlfareInfoReldBztpCd=01",
+   "benefit": "맞춤형 창업교육, 멘토링, 사업화 자금(60명) 및 특화사업장 지원",
+   "dept": "중소벤처기업부 소상공인정책과",
+   "contact": "02-2181-6500",
+   "apply": "거주지 읍/면/동 주민센터, (재)장애인기업종합지원센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001133",
+   "name": "장애인 건강검진기관 지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001133&wlfareInfoReldBztpCd=01",
+   "benefit": "장애친화적 시설·장비·인력을 갖춘 건강검진 서비스 제공",
+   "dept": "보건복지부 장애인건강과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 장애인 건강검진기관에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001063",
+   "name": "주거안정 월세대출",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001063&wlfareInfoReldBztpCd=01",
+   "benefit": "월 최대 60만원, 총 1,440만원 한도 대출(금리 1.3~1.8%)",
+   "dept": "국토교통부 주택기금과",
+   "contact": "1566-9009",
+   "apply": "거주지 읍/면/동 주민센터, 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000047",
+   "name": "고혈압·당뇨병 등록관리사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000047&wlfareInfoReldBztpCd=01",
+   "benefit": "65세 이상 진료비·약제비 일부 지원 및 교육·상담 제공",
+   "dept": "질병관리청 만성질환예방과",
+   "contact": "1339",
+   "apply": "거주지 읍/면/동 주민센터, 참여의원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003189",
+   "name": "중증장애인직업재활지원",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003189&wlfareInfoReldBztpCd=01",
+   "benefit": "월 13만원의 직업적응훈련수당 지급",
+   "dept": "보건복지부 장애인자립기반과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 중증장애인직업재활지원사업 수행기관에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006290",
+   "name": "경남동행론(직접대출)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006290&wlfareInfoReldBztpCd=01",
+   "benefit": "1인당 최대 1백만원 대출",
+   "dept": "금융위원회 서민금융과",
+   "contact": "1397",
+   "apply": "거주지 읍/면/동 주민센터, 서민금융진흥원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000888",
+   "name": "영구임대주택공급",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000888&wlfareInfoReldBztpCd=01",
+   "benefit": "시세 30% 수준의 저렴한 임대료로 주택 공급",
+   "dept": "국토교통부 주거복지지원과",
+   "contact": "1600-1004",
+   "apply": "거주지 읍/면/동 주민센터, 시군구, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000035",
+   "name": "개발제한구역 거주민 생활비용보조사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000035&wlfareInfoReldBztpCd=01",
+   "benefit": "학자금, 전기료 등 생활비용 연 1회 60~100만원 지원",
+   "dept": "국토교통부 녹색도시과",
+   "contact": "1599-0001",
+   "apply": "거주지 읍/면/동 주민센터, 시군구, 읍면동에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00005034",
+   "name": "장애인 건강주치의 시범사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005034&wlfareInfoReldBztpCd=01",
+   "benefit": "건강 주치의의 지속적·포괄적 건강관리 및 방문서비스",
+   "dept": "보건복지부 장애인건강과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006227",
+   "name": "유선전화(인터넷요금전화포함), 초고속(인터넷통신)요금감면",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006227&wlfareInfoReldBztpCd=01",
+   "benefit": "통신요금 30~50% 감면 또는 기본료 면제",
+   "dept": "과학기술정보통신부 통신경쟁정책과",
+   "contact": "국번없이 1523",
+   "apply": "거주지 읍/면/동 주민센터, 주민센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00001167",
+   "name": "장애인기업종합지원센터운영",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001167&wlfareInfoReldBztpCd=01",
+   "benefit": "창업 공간 및 경영활동 지원",
+   "dept": "중소벤처기업부 소상공인정책과",
+   "contact": "02-2181-6500",
+   "apply": "거주지 읍/면/동 주민센터, (재)장애인기업종합지원센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004637",
+   "name": "TV수신료 면제",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01",
+   "benefit": "TV수신료 전액 면제",
+   "dept": "방송통신위원회 방송정책기획과",
+   "contact": "1588",
+   "apply": "거주지 읍/면/동 주민센터, KBS 수신료 콜센터 및 관할 사업지사에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006299",
+   "name": "지역장애인보건의료센터",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006299&wlfareInfoReldBztpCd=01",
+   "benefit": "장애인 건강보건관리 및 교육, 서비스 연계 조정",
+   "dept": "보건복지부 장애인건강과",
+   "contact": "129",
+   "apply": "거주지 읍/면/동 주민센터, 전남대병원에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00006311",
+   "name": "법문화교육(교육센터)",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006311&wlfareInfoReldBztpCd=01",
+   "benefit": "맞춤형, 체험형 법교육 프로그램 진행",
+   "dept": "법무부 인권구조과",
+   "contact": "132",
+   "apply": "거주지 읍/면/동 주민센터, 대한법률구조공단 법문화교육센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00000036",
+   "name": "주거취약계층 주거상향 지원사업",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000036&wlfareInfoReldBztpCd=01",
+   "benefit": "주택물색도우미, 이사도우미 등 지원서비스 제공(현금 지원 없음)",
+   "dept": "국토교통부 주거복지정책과",
+   "contact": "1599-0001",
+   "apply": "거주지 읍/면/동 주민센터, 전국 광역지자체에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00003210",
+   "name": "장애인기업 성장기반구축",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003210&wlfareInfoReldBztpCd=01",
+   "benefit": "자유공모 사업을 통한 성장기반 지원",
+   "dept": "중소벤처기업부 소상공인정책과",
+   "contact": "02-2181-6500",
+   "apply": "거주지 읍/면/동 주민센터, (재)장애인기업종합지원센터에서 ‘서비스 신청’"
+  },
+  {
+   "id": "WLF00004655",
+   "name": "장애인취업성공패키지",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01",
+   "benefit": "취업 지원 및 단계별 참여수당 지급",
+   "dept": "고용노동부 장애인고용과",
+   "contact": "1588-1519",
+   "apply": "담당 시/군/구청 또는 한국장애인고용공단에서 조사 및 심사"
+  },
+  {
+   "id": "WLF00006257",
+   "name": "장애인 건강보험료 경감",
+   "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006257&wlfareInfoReldBztpCd=01",
+   "benefit": "장애 정도에 따라 건강보험료 20~30% 경감",
+   "dept": "보건복지부 보험정책과",
+   "contact": "1577-1000",
+   "apply": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’"
+  }
+ ],
+ "steps": [
+  {
+   "stage": "start",
+   "count": 461,
+   "msg": "복지로 중앙부처 서비스 461개"
+  },
+  {
+   "stage": "understand",
+   "msg": "67세 남성, 어머니와 두 분이 월세 거주, 청각장애(경증) 및 부부 기초연금 수급 중",
+   "ms": 1181,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "stage": "rules",
+   "count": 177,
+   "msg": "나이·신분 조건으로 283개 제외"
+  },
+  {
+   "stage": "screen",
+   "count": 40,
+   "msg": "대상 요약을 대조해 40개 남김",
+   "ms": 22907,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "stage": "deep",
+   "count": 8,
+   "msg": "선정기준 원문을 읽고 맞춤 해당 8개, 확인 필요 15개, 누구나 이용 1개",
+   "ms": 7068
+  }
+ ],
+ "_wall": 59.1
+}

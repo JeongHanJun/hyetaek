@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>혜택한장</title>
+<meta name="description" content="부모님 상황을 한 문장으로 적으면, 복지로 중앙부처 복지서비스 전체를 읽고 받을 수 있는 혜택과 신청 방법을 한 장으로 정리합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23155e75'/%3E%3Cpath d='M18 20h28v28H18z' fill='%23fff'/%3E%3Cpath d='M24 30l6 6 11-12' stroke='%23155e75' stroke-width='5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="logo">한</span> 혜택한장</div>
+    <div class="src">복지로 중앙부처 복지서비스 <b id="svcCount">461</b>개 기준</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="ask" class="hero">
+    <h1>부모님 상황을 한 문장으로 적어 주세요</h1>
+    <p class="lead">복지 서비스 원문을 모두 읽고, 받으실 수 있는 혜택과 신청 방법을 한 장으로 정리합니다.</p>
+    <form id="f">
+      <textarea id="t" rows="3" maxlength="600" placeholder="예) 어머니 78세, 혼자 사세요. 기초연금 받으시고 무릎이 안 좋아서 내년 봄에 수술하실 예정이에요."></textarea>
+      <div class="row">
+        <button id="go" type="submit">찾기</button>
+        <span class="hint">이름·주민번호 같은 개인정보는 적지 마세요.</span>
+      </div>
+    </form>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section id="progress" hidden>
+    <div class="funnel" id="funnel">
+      <div class="stage" data-k="start"><div class="n">461</div><div class="l">전체 서비스</div></div>
+      <div class="arrow">→</div>
+      <div class="stage" data-k="rules"><div class="n">–</div><div class="l">나이·신분 규칙</div></div>
+      <div class="arrow">→</div>
+      <div class="stage" data-k="screen"><div class="n">–</div><div class="l">대상 대조</div></div>
+      <div class="arrow">→</div>
+      <div class="stage hi" data-k="deep"><div class="n">–</div><div class="l">원문 확인 후 해당</div></div>
+    </div>
+    <ol class="log" id="log"></ol>
+  </section>
+
+  <section id="result" hidden>
+    <div class="summary" id="summary"></div>
+    <div id="questions"></div>
+    <h2>받으실 가능성이 높은 혜택 <span class="badge" id="yesN"></span></h2>
+    <div id="yes" class="cards"></div>
+    <h2>한 가지만 더 알면 정해지는 혜택 <span class="badge gray" id="chkN"></span></h2>
+    <div id="chk" class="cards"></div>
+    <details class="more" id="genBox"><summary>누구나 이용할 수 있는 일반 서비스 <span id="genN"></span>개</summary><div id="gen" class="cards"></div></details>
+    <details class="more" id="recvBox"><summary>이미 받고 계신 것으로 보고 뺀 서비스</summary><ul id="recv"></ul></details>
+    <details class="more"><summary>판정에서 가정한 것</summary><ul id="assume"></ul></details>
+
+    <section class="sheet" id="sheet">
+      <div class="sheet-head">
+        <h2>방문표</h2>
+        <button id="print" class="ghost" type="button">인쇄하기</button>
+      </div>
+      <div id="sheetBody"></div>
+      <h3>부모님께 보낼 말</h3>
+      <pre id="msg" class="msg"></pre>
+      <button id="copy" class="ghost" type="button">복사</button>
+    </section>
+    <p class="fine" id="fine"></p>
+    <button id="again" class="ghost" type="button">다른 상황으로 다시 찾기</button>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  자료: 한국사회보장정보원 복지로 중앙부처 복지서비스 Open API(2026-10-02 수집, 기준연도 2026). 지자체 서비스는 포함하지 않습니다.
+  판정은 신청 전 확인용이며, 최종 결정은 신청 기관에서 합니다.
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
