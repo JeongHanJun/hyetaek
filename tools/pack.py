@@ -1,4 +1,4 @@
-"""Build app/public/data/services.json from 복지로 details + list + structured cards."""
+"""Build public/data/services.json from 복지로 details + list + structured cards."""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.join(HERE, "..", "data")
@@ -29,6 +29,6 @@ for sid, e in det["data"].items():
         "apply": (e.get("apply_methods") or [{}])[0].get("description", ""),
     })
 meta = {"source": "한국사회보장정보원 복지로 중앙부처 복지서비스 Open API", "fetched": "2026-10-02", "count": len(items)}
-out = os.path.join(HERE, "..", "app", "public", "data", "services.json")
+out = os.path.join(HERE, "..", "public", "data", "services.json")
 json.dump({"meta": meta, "items": items}, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("packed", len(items), "missing cards", len(missing), os.path.getsize(out) // 1024, "KB")

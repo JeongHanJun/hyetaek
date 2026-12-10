@@ -7,7 +7,7 @@ usage: python run_eval.py BASE_URL [runs]
 Writes eval/results/*.json and eval/RESULTS.md.
 """
 import json, os, re, sys, time, urllib.request, difflib
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "build"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import gem
 
 HERE = os.path.dirname(os.path.abspath(__file__))

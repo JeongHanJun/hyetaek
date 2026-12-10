@@ -1,7 +1,7 @@
 """Draft answer key: for each case, label every service whose life stage fits (or has none)
 by reading the full eligibility text. Disagreements with the agent are reviewed by hand in adjudicate.py."""
 import json, os, re, sys, time, concurrent.futures as cf
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "build"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import gem
 
 HERE = os.path.dirname(os.path.abspath(__file__))
